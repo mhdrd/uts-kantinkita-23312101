@@ -1,3 +1,15 @@
+# User Stories KantinKita
+
+User story berikut ditulis dari sudut pandang pengguna dan dihubungkan dengan Issue yang direncanakan pada GitHub. Nomor Issue mengasumsikan Issue dibuat dengan urutan yang tercantum di bawah; sesuaikan nomor jika GitHub memberikan nomor berbeda.
+
+## Daftar Issue terkait
+
+- **Issue #1 — Menampilkan katalog dan detail menu**
+- **Issue #2 — Membuat keranjang dan checkout pesanan**
+- **Issue #3 — Melihat status pesanan**
+- **Issue #4 — Mengelola data menu sebagai admin**
+- **Issue #5 — Memproses dan memperbarui status pesanan sebagai admin**
+
 ## User stories
 
 ### US-01 — Melihat katalog menu (Issue #1)
